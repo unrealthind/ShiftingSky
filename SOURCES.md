@@ -12,6 +12,7 @@ The packed records in `viewer/tracks.txt` are base64-encoded little-endian float
 ## Constellations and software
 
 - Line patterns in `viewer/figures.json` are adapted from [Stellarium’s Modern sky culture](https://github.com/Stellarium/stellarium/tree/master/skycultures/modern), Stellarium team, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We map HIP identifiers to track indices, calculate centres, and skip segments with missing endpoints (HIP 30665 and 33165). Adapted patterns and gallery visuals incorporating them are shared under CC BY-SA 4.0.
+- [webm-muxer 5.1.4](https://github.com/Vanilagy/webm-muxer) by Vanilagy, [MIT](viewer/webm/LICENSE). Modified to include the final frame in silent constant-frame-rate export durations.
 - [mp4-muxer 5.2.2](https://github.com/Vanilagy/mp4-muxer) by Vanilagy, [MIT](viewer/package/LICENSE). The distribution includes the upstream licence.
 - Original application code: GPL-3.0-only. No footage or audio from the inspiration video is bundled.
 

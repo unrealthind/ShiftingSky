@@ -2,9 +2,9 @@
 
 # Shifting Sky
 
-**Make a looping video wallpaper from the motion of real stars.** Frame a constellation, choose a look and render a silent MP4 in your browser. Or leave the Solar System and see Orion’s Belt from the side.
+**Make a looping video wallpaper from the motion of real stars.** Frame a constellation, choose a look and render a silent MP4 or WebM in your browser. Or leave the Solar System and see Orion’s Belt from the side.
 
-[**Open the studio ↗**](https://unrealthind.github.io/ShiftingSky/)　·　[**Download the Orion wallpaper**](https://github.com/unrealthind/ShiftingSky/releases/download/v1.0.0/Orion-1080p.mp4)　·　[Offline studio](https://github.com/unrealthind/ShiftingSky/releases/download/v1.0.0/ShiftingSky.html)
+[**Open the studio ↗**](https://unrealthind.github.io/ShiftingSky/)　·　[**Download the Orion wallpaper**](https://github.com/unrealthind/ShiftingSky/releases/download/v1.0.0/Orion-1080p.mp4)　·　[Offline studio](https://github.com/unrealthind/ShiftingSky/releases/download/v1.1.0/ShiftingSky.html)
 
 ![A time-lapse of stellar paths over a mountain ridge, rendered by Shifting Sky](media/preview.gif)
 
@@ -15,8 +15,9 @@
 1. **Frame it.** In [Scene](https://unrealthind.github.io/ShiftingSky/), pick a constellation. Drag to reframe. Turn **Lines** off for a clean night sky.
 2. **Give it a look.** In **Appearance**, try **Alpine** for the mountain horizon or **Vectors** to see where the stars have been. The longer the trail duration, the more time each line represents.
 3. **Set the pace.** In **Motion**, choose a loop duration and the **Cinematic** curve. For a calmer desktop, try 120 seconds. The speed dial beside Play is just for previewing.
-4. **Render.** Choose **Export → Video → Render video**, then **Save MP4**. The studio records only the scene, not the controls. Turn off guides you don’t want in the video.
-5. **Set it as your wallpaper.** Import the MP4 into a video wallpaper player and enable repeat. The studio creates the file; it doesn’t change your desktop settings.
+   - **Slow down at Orion** in Scene highlights the selected constellation around its 2016 reference shape. In **Motion → Speed points**, click to add more points and drag to adjust the year and speed on both passes.
+4. **Render.** Choose **Export → Video**, select **MP4 (H.264)** or **WebM (VP9)**, then **Render video** and save the result. The studio records only the scene, not the controls. Turn off guides you don’t want in the video.
+5. **Set it as your wallpaper.** Import the video into a video wallpaper player and enable repeat. The studio creates the file; it doesn’t change your desktop settings.
 
 > **Quick start:** [Download the finished MP4](https://github.com/unrealthind/ShiftingSky/releases/download/v1.0.0/Orion-1080p.mp4) if you just want the wallpaper. No rendering required.
 
@@ -40,7 +41,7 @@ This is an extrapolation, not a photograph of the future. Straight-line motion i
 
 ## Run locally
 
-Download [ShiftingSky.html](https://github.com/unrealthind/ShiftingSky/releases/download/v1.0.0/ShiftingSky.html) and open it in a desktop browser. The catalogue and renderer are embedded. No account or server is required. For video, use a browser with WebCodecs H.264 encoding. Try a smaller output if 4K is unavailable or memory is limited. PNG export is available for still images.
+Download [ShiftingSky.html](https://github.com/unrealthind/ShiftingSky/releases/download/v1.1.0/ShiftingSky.html) and open it in a desktop browser. The catalogue and renderer are embedded. No account or server is required. For video, use a browser with WebCodecs H.264 or VP9 encoding. Try a smaller output if 4K is unavailable or memory is limited. PNG export is available for still images.
 
 | Shortcut | Action |
 | --- | --- |
@@ -68,4 +69,4 @@ Shifting Sky is an independent project. The screenshots, animation and wallpaper
 
 ## Licence
 
-Original code: [GNU GPL v3.0 only](LICENSE). Catalogue data, Stellarium line patterns and the bundled MIT-licensed MP4 muxer retain their respective terms. See [sources and acknowledgements](SOURCES.md).
+Original code: [GNU GPL v3.0 only](LICENSE). Catalogue data, Stellarium line patterns and the bundled MIT-licensed MP4 and WebM muxers retain their respective terms. See [sources and acknowledgements](SOURCES.md).
