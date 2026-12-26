@@ -1,0 +1,1 @@
+SELECT TOP 10000 source_id,ref_epoch,ra,dec,parallax,parallax_error,pmra,pmdec,radial_velocity,radial_velocity_error,phot_g_mean_mag,bp_rp FROM gaiadr3.gaia_source WHERE phot_g_mean_mag < 7 AND parallax > 0 AND pmra IS NOT NULL AND pmdec IS NOT NULL AND radial_velocity IS NOT NULL ORDER BY phot_g_mean_mag ASC
